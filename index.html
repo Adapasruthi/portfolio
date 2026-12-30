@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sruthi Adapa portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of a fresher QA automation and full stack engineer with data science background. Shows about, skills, experience, projects, certifications and contact links. Clean monochrome layout with a green pass accent, styled like a test report. Also known as a developer resume site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: single readable column, sections laid out like a test report with PASS-style status tags. */
+:root{
+  --bg:#f6f7f9; --surface:#ffffff; --ink:#12161c; --muted:#5a6472; --line:#dfe3e9; --accent:#0b7a4b; --accent-soft:#e3f3ec;
+  --display:'Fraunces',Georgia,serif; --body:'IBM Plex Sans',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1216;--surface:#151b21;--ink:#eef1f4;--muted:#9aa5b1;--line:#262e37;--accent:#4cc38a;--accent-soft:#12271f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1216;--surface:#151b21;--ink:#eef1f4;--muted:#9aa5b1;--line:#262e37;--accent:#4cc38a;--accent-soft:#12271f;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--body)}
+h1,h2,h3{text-wrap:balance;margin:0}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px;flex-wrap:wrap}
+.brand{font:500 14px var(--mono);text-decoration:none}
+.nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a.l{font:500 13px var(--mono);color:var(--muted);text-decoration:none}
+.nav a.l:hover{color:var(--ink)}
+</style>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top">sruthi_adapa</a>
+  <ul>
+    <li><a class="l" href="#about">about</a></li>
+    <li><a class="l" href="#skills">skills</a></li>
+    <li><a class="l" href="#experience">experience</a></li>
+    <li><a class="l" href="#projects">projects</a></li>
+    <li><a class="l" href="#contact">contact</a></li>
+  </ul>
+</div></header>
+
+<style>
+.hero{padding:56px 0 40px}
+.hero .grid{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:start}
+.tag{display:inline-block;font:500 12px var(--mono);color:var(--accent);background:var(--accent-soft);padding:3px 10px;border-radius:99px;margin-bottom:16px}
+.hero h1{font:600 clamp(2.4rem,6vw,3.6rem)/1.05 var(--display);letter-spacing:-0.01em}
+.hero .role{font:500 1.1rem var(--body);margin:14px 0 6px}
+.hero p.sub{color:var(--muted);max-width:46ch;margin:0 0 22px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{font:500 14px var(--body);padding:10px 16px;border-radius:8px;border:1px solid var(--ink);text-decoration:none;background:var(--ink);color:var(--bg)}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn:hover{border-color:var(--accent)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.term{font:400 13px/1.8 var(--mono);padding:16px 18px;min-width:0;overflow-x:auto}
+.term .h{color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:10px}
+.term .k{color:var(--muted)}
+.term .ok{color:var(--accent);font-weight:500}
+@media (max-width:720px){.hero .grid{grid-template-columns:1fr}.hero{padding-top:36px}}
+</style>
+<main id="top">
+<section class="hero"><div class="wrap"><div class="grid">
+  <div>
+    <span class="tag">Open to full-time roles in Hyderabad</span>
+    <h1>Sruthi Adapa</h1>
+    <p class="role">QA Automation and Full Stack Engineer</p>
+    <p class="sub">2026 B.Tech graduate in Computer Science (Data Science). I spent a year at RealPage testing and building software, and I enjoy making test suites that catch real problems early.</p>
+    <div class="btns">
+      <a class="btn" href="#projects">See my projects</a>
+      <a class="btn alt" href="#contact">Get in touch</a>
+    </div>
+  </div>
+  <div class="card term" aria-label="Profile summary">
+    <div class="h">profile.report</div>
+    <div><span class="k">role      </span> QA / SDET, Software Engineer</div>
+    <div><span class="k">degree    </span> B.Tech CSE (Data Science)</div>
+    <div><span class="k">cgpa      </span> 8.3 / 10</div>
+    <div><span class="k">interned  </span> RealPage, 1 year</div>
+    <div><span class="k">location  </span> Hyderabad, Telangana</div>
+    <div><span class="k">status    </span> <span class="ok">PASS</span> ready to join</div>
+  </div>
+</div></div></section>
+
+<style>
+section.s{padding:44px 0;border-top:1px solid var(--line)}
+.eyebrow{font:500 12px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px}
+h2{font:600 1.9rem/1.15 var(--display);margin-bottom:20px}
+.about p{max-width:65ch;margin:0 0 14px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:22px}
+.fact{padding:14px 16px}
+.fact b{display:block;font:600 1.5rem var(--display);font-variant-numeric:tabular-nums}
+.fact span{color:var(--muted);font-size:14px}
+</style>
+<section class="s about" id="about"><div class="wrap">
+  <div class="eyebrow">01 about</div>
+  <h2>Testing first, building too</h2>
+  <p>I am a Computer Science graduate with a Data Science specialisation from Vaagdevi College of Engineering, Telangana. At RealPage I worked as a QA Automation and Full Stack intern, writing automated tests, checking REST APIs, querying data with SQL and Google BigQuery, and reporting defects in an Agile team.</p>
+  <p>Outside work I build PyTest projects on GitHub, including one that tests an LLM and RAG style API. I am looking for a fresher role in QA, SDET, software engineering or data work.</p>
+  <div class="facts">
+    <div class="card fact"><b>40%</b><span>less regression effort through automation at RealPage</span></div>
+    <div class="card fact"><b>100+</b><span>test cases executed and tracked in JIRA</span></div>
+    <div class="card fact"><b>17</b><span>tests in my LLM API testing project</span></div>
+    <div class="card fact"><b>8.3</b><span>CGPA in B.Tech CSE (Data Science)</span></div>
+  </div>
+</div></section>
+
+<style>
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.group{padding:18px}
+.group h3{font:500 13px var(--mono);color:var(--accent);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:400 13px var(--body);padding:3px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg)}
+</style>
+<section class="s" id="skills"><div class="wrap">
+  <div class="eyebrow">02 skills</div>
+  <h2>What I work with</h2>
+  <div class="groups">
+    <div class="card group"><h3>testing_and_automation</h3><div class="chips">
+      <span class="chip">Selenium WebDriver</span><span class="chip">Playwright (TypeScript)</span><span class="chip">PyTest</span><span class="chip">TestNG</span><span class="chip">Maven</span><span class="chip">Postman</span><span class="chip">REST API testing</span><span class="chip">Exploratory testing</span><span class="chip">JIRA</span><span class="chip">JMeter (basics)</span><span class="chip">SoapUI (basics)</span><span class="chip">Appium (basics)</span><span class="chip">Cucumber/Gherkin (basics)</span></div></div>
+    <div class="card group"><h3>languages</h3><div class="chips">
+      <span class="chip">Python</span><span class="chip">Java</span><span class="chip">SQL</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span></div></div>
+    <div class="card group"><h3>web_and_databases</h3><div class="chips">
+      <span class="chip">React.js</span><span class="chip">Next.js</span><span class="chip">HTML5 / CSS3</span><span class="chip">Node.js / Express</span></div></div>
+    <div class="card group"><h3>sql_and_big_data</h3><div class="chips">
+      <span class="chip">SQL: joins, subqueries, aggregations</span><span class="chip">Google BigQuery</span><span class="chip">Big Data analytics</span><span class="chip">Data extraction and validation</span><span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">MongoDB</span></div></div>
+    <div class="card group"><h3>data_and_analytics</h3><div class="chips">
+      <span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Scikit-learn</span><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">Jupyter Notebook</span></div></div>
+    <div class="card group"><h3>cloud_and_devops</h3><div class="chips">
+      <span class="chip">GitHub Actions</span><span class="chip">Git / GitHub</span><span class="chip">Docker</span><span class="chip">Azure DevOps</span><span class="chip">AWS (certified)</span><span class="chip">Google Cloud</span><span class="chip">Jenkins (basics)</span></div></div>
+    <div class="card group"><h3>ai_tooling</h3><div class="chips">
+      <span class="chip">LangChain / LangGraph</span><span class="chip">MCP</span><span class="chip">n8n</span><span class="chip">Embeddings and vector DBs</span><span class="chip">Guardrails</span></div></div>
+  </div>
+</div></section>
+
+<style>
+.job{padding:22px}
+.job .top{display:flex;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;align-items:baseline;margin-bottom:10px}
+.job h3{font:600 1.15rem var(--body)}
+.job .when{font:400 13px var(--mono);color:var(--muted)}
+.job ul{margin:0;padding-left:20px;display:grid;gap:8px}
+.job li::marker{color:var(--accent)}
+</style>
+<section class="s" id="experience"><div class="wrap">
+  <div class="eyebrow">03 experience</div>
+  <h2>Where I have worked</h2>
+  <article class="card job">
+    <div class="top"><h3>QA Automation and Full Stack Intern, RealPage</h3><span class="when">Sep 2025 to Sep 2026 · Hyderabad</span></div>
+    <ul>
+      <li>Reduced regression effort by 40% through test automation, executing 100+ test cases and tracking issues in JIRA across Agile sprints.</li>
+      <li>Wrote SQL queries in Google BigQuery (GCP) to extract and analyse data, and checked backend data consistency with REST API tests.</li>
+      <li>Analysed test results and defect data to find patterns, and reported findings and risks clearly to developers and stakeholders.</li>
+      <li>Documented processes, test results and analytical findings while working with cross-functional teams.</li>
+    </ul>
+  </article>
+</div></section>
+
+<style>
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
+.proj{padding:20px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.proj h3{font:600 1.1rem var(--body)}
+.proj p{margin:0;color:var(--muted);font-size:15px}
+.proj .stack{font:400 12px var(--mono);color:var(--accent)}
+.proj ul{margin:0;padding-left:18px;font-size:15px;display:grid;gap:4px}
+.proj .go{margin-top:auto;font:500 13px var(--mono);text-decoration:none;border-bottom:1px solid var(--accent);align-self:flex-start}
+.proj .go:hover{color:var(--accent)}
+</style>
+<section class="s" id="projects"><div class="wrap">
+  <div class="eyebrow">04 projects</div>
+  <h2>Things I have built</h2>
+  <div class="projects">
+    <article class="card proj">
+      <h3>API Automation with PyTest</h3>
+      <div class="stack">Python · PyTest · pytest-html · GitHub Actions</div>
+      <ul>
+        <li>API test suite using fixtures and parametrised tests.</li>
+        <li>Smoke and regression markers to run the right tests at the right time.</li>
+        <li>HTML test reports, and CI that runs the suite on every push.</li>
+      </ul>
+      <a class="go" href="https://github.com/Adapasruthi/api-automation-pytest">View on GitHub</a>
+    </article>
+    <article class="card proj">
+      <h3>LLM API Testing with PyTest</h3>
+      <div class="stack">Python · PyTest · Flask · GitHub Actions</div>
+      <ul>
+        <li>17 tests against a Flask mock of an LLM and RAG style service.</li>
+        <li>Checks response structure, grounding, error handling and edge cases.</li>
+        <li>Runs automatically in a GitHub Actions workflow.</li>
+      </ul>
+      <a class="go" href="https://github.com/Adapasruthi/llm-api-testing-pytest">View on GitHub</a>
+    </article>
+    <article class="card proj">
+      <h3>Movie Recommendation System</h3>
+      <div class="stack">Python · Pandas · NumPy · Machine Learning</div>
+      <ul>
+        <li>Cleaned and transformed large movie datasets, handling missing values and duplicates.</li>
+        <li>Built the recommendation logic and analysed results to improve how relevant suggestions are.</li>
+      </ul>
+    </article>
+    <article class="card proj">
+      <h3>Personal Fitness Tracker</h3>
+      <div class="stack">Python · Streamlit · Scikit-learn · Pandas</div>
+      <ul>
+        <li>Preprocessed data and trained a Random Forest model to predict calories burned.</li>
+        <li>Built an interactive app that takes user inputs and shows the prediction.</li>
+      </ul>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.box{padding:20px}
+.box h3{font:500 13px var(--mono);color:var(--accent);margin-bottom:12px}
+.box ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:15px}
+.box .edu b{display:block}
+.box .edu span{color:var(--muted);font-size:14px}
+</style>
+<section class="s" id="education"><div class="wrap">
+  <div class="eyebrow">05 education and credentials</div>
+  <h2>Learning and recognition</h2>
+  <div class="two">
+    <div class="card box"><h3>education</h3>
+      <div class="edu"><b>B.Tech, Computer Science Engineering (Data Science)</b>
+      <span>Vaagdevi College of Engineering, Telangana · 2022 to 2026 · CGPA 8.3 / 10</span></div></div>
+    <div class="card box"><h3>certifications</h3><ul>
+      <li>AWS Cloud Certification</li><li>Cisco: Data Science</li><li>IBM SkillsBuild: Python</li><li>MongoDB University</li><li>CognitiveClass: Python</li></ul></div>
+    <div class="card box"><h3>leadership</h3><ul>
+      <li>IEEE Student Volunteer</li><li>Club Head, Data Fusion 2024</li><li>Vice Captain, NSPAC 2024</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+.contact{padding:28px;display:grid;gap:14px}
+.contact p{margin:0;max-width:58ch}
+.rows{display:grid;gap:10px;font:400 14px var(--mono)}
+.rows div{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.rows .k{color:var(--muted);min-width:74px}
+.rows a{text-decoration:none;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.rows a:hover{border-color:var(--accent);color:var(--accent)}
+.copy{font:500 12px var(--mono);padding:3px 10px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--ink);cursor:pointer}
+.copy:hover{border-color:var(--accent)}
+footer{padding:28px 0 44px;color:var(--muted);font:400 13px var(--mono)}
+</style>
+<section class="s" id="contact"><div class="wrap">
+  <div class="eyebrow">06 contact</div>
+  <h2>Let's talk</h2>
+  <div class="card contact">
+    <p>I am looking for a full-time fresher role in QA, SDET, software engineering or data. The quickest way to reach me is email.</p>
+    <div class="rows">
+      <div><span class="k">email</span><span id="mail">adapashruthi12627@gmail.com</span><button class="copy" id="copybtn" type="button">Copy</button></div>
+      <div><span class="k">linkedin</span><a href="https://linkedin.com/in/adapa-sruthi">linkedin.com/in/adapa-sruthi</a></div>
+      <div><span class="k">github</span><a href="https://github.com/Adapasruthi">github.com/Adapasruthi</a></div>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">Sruthi Adapa · Hyderabad, Telangana</div></footer>
+
+<script>
+(function(){
+  var b=document.getElementById('copybtn');
+  b.addEventListener('click',function(){
+    var t=document.getElementById('mail').textContent;
+    try{
+      navigator.clipboard.writeText(t).then(function(){b.textContent='Copied'},function(){b.textContent='Select the text'});
+    }catch(e){b.textContent='Select the text'}
+    setTimeout(function(){b.textContent='Copy'},1800);
+  });
+})();
+</script>
+</body>
+</html>
